@@ -288,3 +288,83 @@ body {
   color: #6b7194;
   font-size: 0.88rem;
 }
+
+/* =========================================================
+   Responsive design
+   Tablet and mobile screens
+   ========================================================= */
+
+/* Tablet: slightly smaller spacing */
+@media (max-width: 768px) {
+  .app-header h1 {
+    font-size: 1.9rem;
+  }
+
+  .card {
+    padding: 20px;
+  }
+}
+
+/* Mobile: form fields stack vertically, full width */
+@media (max-width: 600px) {
+  .app-header {
+    padding: 28px 14px 24px;
+  }
+
+  .app-header h1 {
+    font-size: 1.65rem;
+  }
+
+  .container {
+    margin: 18px auto;
+    padding: 0 12px;
+  }
+
+  .card {
+    padding: 18px 14px;
+  }
+
+  /* Stack the form fields one below another */
+  .task-form {
+    grid-template-columns: 1fr;
+  }
+
+  .field,
+  .field-title {
+    flex: none;
+    width: 100%;
+  }
+
+  .btn-add {
+    width: 100%;
+    padding: 12px;
+  }
+
+  /* Heading and filters stack neatly */
+  .list-head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .filters {
+    flex-wrap: wrap;
+  }
+
+  /* Task rows wrap: title on first line,
+     badge, date and buttons below it */
+  .task {
+    gap: 8px;
+  }
+
+  .task-main {
+    flex: 1 1 100%;
+  }
+
+  .actions {
+    margin-left: 0;
+  }
+
+  .summary {
+    text-align: left;
+  }
+}
