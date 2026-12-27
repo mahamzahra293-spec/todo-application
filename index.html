@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Daily Tasks - Todo Application</title>
+</head>
+<body>
+
+  <!-- ================= Header ================= -->
+  <header class="app-header">
+    <h1>My Daily Tasks</h1>
+    <p class="subtitle">Organize your day, one task at a time.</p>
+  </header>
+
+  <!-- ================= Main content ================= -->
+  <main class="container">
+
+    <!-- Add Task form -->
+    <section class="card" aria-labelledby="add-task-heading">
+      <h2 id="add-task-heading">Add a New Task</h2>
+
+      <form class="task-form" action="#" method="post">
+        <div class="field field-title">
+          <label for="task-title">Task Title</label>
+          <input type="text" id="task-title" name="task-title"
+                 placeholder="e.g. Complete MERN assignment" />
+        </div>
+
+        <div class="field">
+          <label for="due-date">Due Date</label>
+          <input type="date" id="due-date" name="due-date" />
+        </div>
+
+        <div class="field">
+          <label for="priority">Priority</label>
+          <select id="priority" name="priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-add">Add Task</button>
+      </form>
+    </section>
+
+    <!-- Filter buttons -->
+    <section class="card" aria-labelledby="task-list-heading">
+      <div class="list-head">
+        <h2 id="task-list-heading">My Tasks</h2>
+
+        <nav class="filters" aria-label="Task filters">
+          <button type="button" class="btn btn-filter active">All</button>
+          <button type="button" class="btn btn-filter">Active</button>
+          <button type="button" class="btn btn-filter">Completed</button>
+        </nav>
+      </div>
+
+      <!-- Task list -->
+      <ul class="task-list">
+
+        <li class="task">
+          <label class="task-main">
+            <input type="checkbox" />
+            <span class="task-title">Complete MERN Exercise 1</span>
+          </label>
+          <span class="badge badge-high">High</span>
+          <span class="due">Due: 02 Jan 2027</span>
+          <span class="actions">
+            <button type="button" class="btn btn-edit">Edit</button>
+            <button type="button" class="btn btn-delete">Delete</button>
+          </span>
+        </li>
+
+        <li class="task">
+          <label class="task-main">
+            <input type="checkbox" />
+            <span class="task-title">Revise React notes</span>
+          </label>
+          <span class="badge badge-medium">Medium</span>
+          <span class="due">Due: 03 Jan 2027</span>
+          <span class="actions">
+            <button type="button" class="btn btn-edit">Edit</button>
+            <button type="button" class="btn btn-delete">Delete</button>
+          </span>
+        </li>
+
+        <li class="task">
+          <label class="task-main">
+            <input type="checkbox" />
+            <span class="task-title">Pay electricity bill</span>
+          </label>
+          <span class="badge badge-high">High</span>
+          <span class="due">Due: 05 Jan 2027</span>
+          <span class="actions">
+            <button type="button" class="btn btn-edit">Edit</button>
+            <button type="button" class="btn btn-delete">Delete</button>
+          </span>
+        </li>
+
+        <li class="task">
+          <label class="task-main">
+            <input type="checkbox" />
+            <span class="task-title">Buy groceries</span>
+          </label>
+          <span class="badge badge-low">Low</span>
+          <span class="due">Due: 01 Jan 2027</span>
+          <span class="actions">
+            <button type="button" class="btn btn-edit">Edit</button>
+            <button type="button" class="btn btn-delete">Delete</button>
+          </span>
+        </li>
+
+        <li class="task completed">
+          <label class="task-main">
+            <input type="checkbox" checked />
+            <span class="task-title">Morning walk</span>
+          </label>
+          <span class="badge badge-medium">Medium</span>
+          <span class="due">Due: 28 Dec 2026</span>
+          <span class="actions">
+            <button type="button" class="btn btn-edit">Edit</button>
+            <button type="button" class="btn btn-delete">Delete</button>
+          </span>
+        </li>
+
+        <li class="task completed">
+          <label class="task-main">
+            <input type="checkbox" checked />
+            <span class="task-title">Call Ammi</span>
+          </label>
+          <span class="badge badge-low">Low</span>
+          <span class="due">Due: 27 Dec 2026</span>
+          <span class="actions">
+            <button type="button" class="btn btn-edit">Edit</button>
+            <button type="button" class="btn btn-delete">Delete</button>
+          </span>
+        </li>
+
+      </ul>
+
+      <p class="summary">6 tasks &middot; 4 active &middot; 2 completed</p>
+    </section>
+
+  </main>
+
+  <!-- ================= Footer ================= -->
+  <footer class="app-footer">
+    <p>My Daily Tasks &mdash; Todo Application | Full Stack Development with MERN, Exercise 1</p>
+    <p>Made by Maham Zahra</p>
+  </footer>
+
+</body>
+</html>
