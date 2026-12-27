@@ -1,0 +1,290 @@
+/* =========================================================
+   My Daily Tasks - Todo Application
+   Author: Maham Zahra
+   Exercise 1 - Full Stack Development with MERN
+   ========================================================= */
+
+/* ---------- Basic reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  background-color: #eef1fb;
+  color: #232946;
+  line-height: 1.5;
+}
+
+/* ---------- Header ---------- */
+.app-header {
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: #ffffff;
+  text-align: center;
+  padding: 36px 16px 30px;
+}
+
+.app-header h1 {
+  font-size: 2.2rem;
+  letter-spacing: 0.5px;
+}
+
+.subtitle {
+  margin-top: 6px;
+  color: #e0e7ff;
+  font-size: 1rem;
+}
+
+/* ---------- Layout ---------- */
+.container {
+  max-width: 880px;
+  margin: 28px auto;
+  padding: 0 16px;
+}
+
+.card {
+  background-color: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(35, 41, 70, 0.10);
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.card h2 {
+  font-size: 1.25rem;
+  margin-bottom: 16px;
+  color: #3730a3;
+}
+
+/* ---------- Add Task form (CSS Grid) ---------- */
+.task-form {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;
+  gap: 14px;
+  align-items: end;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1 1 170px;
+  min-width: 0;
+}
+
+.field-title {
+  flex: 2 1 280px;
+}
+
+.field label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #475069;
+}
+
+.field input,
+.field select {
+  padding: 10px 12px;
+  border: 1.5px solid #c7cdf0;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  background-color: #fbfbff;
+  height: 42px;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.field input:focus,
+.field select:focus {
+  outline: none;
+  border-color: #4f46e5;
+}
+
+/* ---------- Buttons ---------- */
+.btn {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  font-family: inherit;
+  cursor: pointer;
+  flex: 0 0 auto;
+  width: auto;
+  height: 42px;
+  line-height: 1;
+}
+
+.btn-add {
+  background-color: #4f46e5;
+  color: #ffffff;
+}
+
+.btn-add:hover {
+  background-color: #4338ca;
+}
+
+/* ---------- Task list head + filters ---------- */
+.list-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.list-head h2 {
+  margin-bottom: 0;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 8px;
+  flex: 0 0 auto;
+}
+
+.btn-filter {
+  height: 38px;
+  background-color: #eef1fb;
+  color: #3730a3;
+  padding: 8px 16px;
+}
+
+.btn-filter:hover {
+  background-color: #dfe4fb;
+}
+
+.btn-filter.active {
+  background-color: #4f46e5;
+  color: #ffffff;
+}
+
+/* ---------- Task rows ---------- */
+.task-list {
+  list-style: none;
+}
+
+.task {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 12px;
+  border: 1px solid #e4e7f7;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  background-color: #fbfbff;
+}
+
+.task:hover {
+  border-color: #c7cdf0;
+}
+
+.task-main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1 1 220px;
+  cursor: pointer;
+}
+
+.task-main input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #4f46e5;
+  cursor: pointer;
+}
+
+.task-title {
+  font-weight: 600;
+}
+
+/* Completed task: line-through and muted colour */
+.task.completed .task-title {
+  text-decoration: line-through;
+  color: #8a90a8;
+}
+
+.task.completed {
+  background-color: #f3f4fa;
+}
+
+.due {
+  font-size: 0.85rem;
+  color: #6b7194;
+  white-space: nowrap;
+}
+
+/* ---------- Priority labels ---------- */
+.badge {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.badge-low {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.badge-medium {
+  background-color: #ffedd5;
+  color: #c2410c;
+}
+
+.badge-high {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+/* ---------- Edit / Delete ---------- */
+.actions {
+  display: flex;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.btn-edit {
+  height: 34px;
+  background-color: #e0e7ff;
+  color: #3730a3;
+  padding: 7px 14px;
+}
+
+.btn-edit:hover {
+  background-color: #c7d2fe;
+}
+
+.btn-delete {
+  height: 34px;
+  background-color: #fee2e2;
+  color: #b91c1c;
+  padding: 7px 14px;
+}
+
+.btn-delete:hover {
+  background-color: #fecaca;
+}
+
+.summary {
+  margin-top: 14px;
+  font-size: 0.88rem;
+  color: #6b7194;
+  text-align: right;
+}
+
+/* ---------- Footer ---------- */
+.app-footer {
+  text-align: center;
+  padding: 22px 16px 30px;
+  color: #6b7194;
+  font-size: 0.88rem;
+}
